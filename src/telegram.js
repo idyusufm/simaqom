@@ -2,9 +2,10 @@ const PROXY_URL = 'https://script.google.com/macros/s/AKfycbwE9BDYMFruz01TdGuqFq
 
 export async function notifyTelegram(text, email) {
   try {
-    await fetch(PROXY_URL, {
+        await fetch(PROXY_URL, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain' },
       body: JSON.stringify({ text, email }),
     })
   } catch (e) {

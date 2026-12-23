@@ -1,4 +1,4 @@
-const PROXY_URL = 'https://simaqom-telebot.id-yusufm.workers.dev/'
+const PROXY_URL = 'https://script.google.com/macros/s/AKfycbyKbWISSHkgQhsck9-QWV0LesJd51lgvyewtgBFT1tovVYepEla6bZWCvJU1hI-28pv/exec'
 
 export async function notifyTelegram(text, email) {
   try {
